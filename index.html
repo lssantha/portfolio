@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Home —</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body class="bg-gray-900 text-gray-100">
+    <nav class="max-w-5xl mx-auto p-6 flex justify-between items-center">
+      <div class="text-xl font-semibold"></div>
+      <div class="space-x-2">
+        <a
+          href="index.html"
+          class="px-3 py-1 rounded bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 hover:opacity-90 transition"
+          >Home</a
+        >
+        <a
+          href="about.html"
+          class="px-3 py-1 rounded bg-gradient-to-r from-green-400 to-blue-500 hover:opacity-90 transition"
+          >About</a
+        >
+        <a
+          href="projects.html"
+          class="px-3 py-1 rounded bg-gradient-to-r from-yellow-400 to-orange-500 hover:opacity-90 transition"
+          >Projects</a
+        >
+        <a
+          href="contact.html"
+          class="px-3 py-1 rounded bg-gradient-to-r from-pink-500 to-red-500 hover:opacity-90 transition"
+          >Contact</a
+        >
+      </div>
+    </nav>
+    <main class="max-w-5xl mx-auto p-6">
+      <section class="grid lg:grid-cols-2 gap-8 items-center">
+        <div>
+          <h1 class="text-4xl font-bold mb-4">
+            Hi, I'm John Doe — QA Engineer & Full-Stack Developer
+          </h1>
+          <p class="mb-4">
+            Passionate QA Engineer and Full-Stack Developer with hands-on
+            experience in automation testing (Selenium + Java), API testing with
+            Postman, and building scalable web applications using Java and MERN
+            stack. I build reliable software and robust automated test suites.
+          </p>
+          <div class="space-x-3">
+            <a href="projects.html" class="px-4 py-2 bg-indigo-600 rounded"
+              >View Projects</a
+            >
+            <a
+              href="resume/John-Doe-Resume.pdf"
+              class="px-4 py-2 border rounded"
+              download
+              >Download CV</a
+            >
+          </div>
+        </div>
+        <div class="relative w-full max-h-96 flex items-center justify-center">
+          <div
+            class="relative w-72 h-72 rounded-full overflow-hidden shadow-2xl border-4 border-indigo-500 transform hover:scale-105 transition-transform duration-500"
+          >
+            <img
+              src="assets/images/Hero.png"
+              alt="Hero"
+              class="w-full h-full object-cover"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"
+            ></div>
+          </div>
+          <div
+            class="absolute -bottom-6 bg-indigo-600 text-white px-4 py-2 rounded-full shadow-lg text-sm font-semibold"
+          >
+            Welcome to My Portfolio
+          </div>
+        </div>
+      </section>
+
+      <section class="mt-12">
+        <h2 class="text-2xl font-bold mb-4">Key Skills</h2>
+        <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-4">
+          <div class="p-4 bg-gray-800 rounded">Selenium WebDriver (Java)</div>
+          <div class="p-4 bg-gray-800 rounded">TestNG & Automation</div>
+          <div class="p-4 bg-gray-800 rounded">API Testing (Postman)</div>
+          <div class="p-4 bg-gray-800 rounded">Java, JavaScript, Python</div>
+          <div class="p-4 bg-gray-800 rounded">MySQL, MongoDB</div>
+          <div class="p-4 bg-gray-800 rounded">Git / CI-CD basics</div>
+        </div>
+      </section>
+
+      <section class="mt-12">
+        <h2 class="text-2xl font-bold mb-4">Selected Projects</h2>
+        <div class="grid md:grid-cols-2 gap-6">
+          <article class="bg-gray-800 rounded p-4">
+            <img
+              src="assets/images/project-1.jpg"
+              alt="Project 1"
+              class="w-full h-40 object-cover rounded mb-3"
+            />
+            <h3 class="font-semibold">E-commerce Web Application Testing</h3>
+            <p class="text-sm">
+              70+ automated test cases using Selenium WebDriver, Java, TestNG —
+              improved test coverage and reduced regression time.
+            </p>
+            <a href="projects.html#opencart" class="text-indigo-400 text-sm"
+              >Read more</a
+            >
+          </article>
+          <article class="bg-gray-800 rounded p-4">
+            <img
+              src="assets/images/project-2.jpg"
+              alt="Project 2"
+              class="w-full h-40 object-cover rounded mb-3"
+            />
+            <h3 class="font-semibold">Online Staff Management System</h3>
+            <p class="text-sm">
+              Full-stack app built with Java, JSP, Servlets, JS, XML and MySQL.
+            </p>
+            <a href="projects.html#staff" class="text-indigo-400 text-sm"
+              >Read more</a
+            >
+          </article>
+        </div>
+      </section>
+
+      <section class="mt-12 bg-gray-800 p-6 rounded shadow">
+        <h2 class="text-2xl font-bold mb-4">Contact Information</h2>
+        <ul class="space-y-2">
+          <li>
+            <strong>Email:</strong>
+            <a href="mailto:chamudithasenanayakee@gmail.com" class="underline"
+              >johndoe@example.com</a
+            >
+          </li>
+          <li>
+            <strong>Phone:</strong>
+            <a href="tel:+94700000000" class="underline">+94 700000000</a>
+          </li>
+          <li>
+            <strong>LinkedIn:</strong>
+            <a
+              href="https://linkedin.com/in/johndoe"
+              target="_blank"
+              class="underline"
+              >linkedin.com</a
+            >
+          </li>
+          <li>
+            <strong>GitHub:</strong>
+            <a
+              href="https://github.com/johndoe"
+              target="_blank"
+              class="underline"
+              >github.com</a
+            >
+          </li>
+        </ul>
+      </section>
+    </main>
+    <footer class="max-w-5xl mx-auto p-6 text-center text-sm text-gray-400">
+      © 2025 John Doe
+    </footer>
+  </body>
+</html>

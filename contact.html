@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact —</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body class="bg-gray-900 text-gray-100">
+    <nav class="max-w-5xl mx-auto p-6 flex justify-between items-center">
+      <div class="text-xl font-semibold"></div>
+      <div class="space-x-2">
+        <a
+          href="index.html"
+          class="px-3 py-1 rounded bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 hover:opacity-90 transition"
+          >Home</a
+        >
+        <a
+          href="about.html"
+          class="px-3 py-1 rounded bg-gradient-to-r from-green-400 to-blue-500 hover:opacity-90 transition"
+          >About</a
+        >
+        <a
+          href="projects.html"
+          class="px-3 py-1 rounded bg-gradient-to-r from-yellow-400 to-orange-500 hover:opacity-90 transition"
+          >Projects</a
+        >
+        <a
+          href="contact.html"
+          class="px-3 py-1 rounded bg-gradient-to-r from-pink-500 to-red-500 hover:opacity-90 transition"
+          >Contact</a
+        >
+      </div>
+    </nav>
+    <main class="max-w-3xl mx-auto p-6">
+      <h1 class="text-3xl font-bold mb-6">Get in touch</h1>
+      <p class="mb-6">
+        Have a project in mind or want to collaborate? I’m always open to
+        discussing opportunities in QA, automation, and web development.
+      </p>
+
+      <!-- Contact form (Formspree example) -->
+      <form
+        action="https://formspree.io/f/your-form-id"
+        method="POST"
+        class="space-y-4 bg-gray-800 p-6 rounded"
+      >
+        <label class="block">
+          <span class="block mb-1">Name</span>
+          <input
+            name="name"
+            required
+            class="w-full p-2 rounded bg-gray-900 border border-gray-700"
+          />
+        </label>
+        <label class="block">
+          <span class="block mb-1">Email</span>
+          <input
+            name="email"
+            type="email"
+            required
+            class="w-full p-2 rounded bg-gray-900 border border-gray-700"
+          />
+        </label>
+        <label class="block">
+          <span class="block mb-1">Message</span>
+          <textarea
+            name="message"
+            rows="6"
+            required
+            class="w-full p-2 rounded bg-gray-900 border border-gray-700"
+          ></textarea>
+        </label>
+        <button
+          type="submit"
+          class="px-4 py-2 bg-indigo-600 rounded hover:bg-indigo-500"
+        >
+          Send Message
+        </button>
+      </form>
+
+      <div class="mt-12 bg-gray-800 p-6 rounded shadow">
+        <h3 class="font-semibold text-xl mb-4">Contact Information</h3>
+        <ul class="space-y-2">
+          <li>
+            <strong>Email:</strong>
+            <a href="mailto:johndoe@example.com" class="underline"
+              >johndoe@example.com</a
+            >
+          </li>
+          <li>
+            <strong>Phone:</strong>
+            <a href="tel:+94700000000" class="underline">+94 700000000</a>
+          </li>
+          <li>
+            <strong>LinkedIn:</strong>
+            <a href="https://linkedin.com" target="_blank" class="underline"
+              >linkedin.com</a
+            >
+          </li>
+          <li>
+            <strong>GitHub:</strong>
+            <a href="https://github.com" target="_blank" class="underline"
+              >github.com</a
+            >
+          </li>
+        </ul>
+      </div>
+    </main>
+    <footer class="max-w-5xl mx-auto p-6 text-center text-sm text-gray-400">
+      © 2025 John Doe
+    </footer>
+  </body>
+</html>
